@@ -1,0 +1,12 @@
+{
+  "entry": "pi-rpc",
+  "label": "idle-pi-rpc",
+  "idle": true,
+  "tree_rss_mib": 108.78,
+  "tree_anon_mib": 59.47,
+  "cg_peak_mib": 69.65,
+  "n_procs": 1,
+  "samples": 22,
+  "mode": "teleai-noext",
+  "ready_ms": 373.1
+}

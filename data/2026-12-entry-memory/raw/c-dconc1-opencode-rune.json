@@ -1,0 +1,20 @@
+{
+  "entry": "opencode-rune",
+  "label": "dconc1-opencode-rune",
+  "mode": "teleai-noext",
+  "episodes": 1,
+  "ready_ms": 0.5,
+  "wall_s": 36.7,
+  "success_verified": true,
+  "per_session_ok": [
+    true
+  ],
+  "memory": {
+    "tree_rss_max_mib": 641.54,
+    "tree_anon_max_mib": 344.38,
+    "cg_peak_mib": 758.71,
+    "n_procs_max": 4,
+    "samples": 182
+  },
+  "root_dir": "/tmp/rpi-c/rconc-dconc1-opencode-rune-20943a"
+}

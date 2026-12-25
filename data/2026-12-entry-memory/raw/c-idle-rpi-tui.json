@@ -1,0 +1,12 @@
+{
+  "entry": "rpi-tui",
+  "label": "idle-rpi-tui",
+  "idle": true,
+  "tree_rss_mib": 30.02,
+  "tree_anon_mib": 2.86,
+  "cg_peak_mib": 6.08,
+  "n_procs": 1,
+  "samples": 30,
+  "mode": "teleai-noext",
+  "cg_current_mib": 5.54
+}

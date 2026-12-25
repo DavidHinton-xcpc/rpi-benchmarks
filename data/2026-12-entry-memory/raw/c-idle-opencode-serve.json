@@ -1,0 +1,12 @@
+{
+  "entry": "opencode-serve",
+  "label": "idle-opencode-serve",
+  "idle": true,
+  "tree_rss_mib": 228.58,
+  "tree_anon_mib": 170.62,
+  "cg_peak_mib": 202.52,
+  "n_procs": 1,
+  "samples": 26,
+  "mode": "teleai-noext",
+  "cg_current_mib": 172.4
+}

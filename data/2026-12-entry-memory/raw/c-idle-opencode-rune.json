@@ -1,0 +1,12 @@
+{
+  "entry": "opencode-rune",
+  "label": "idle-opencode-rune",
+  "idle": true,
+  "tree_rss_mib": 707.81,
+  "tree_anon_mib": 424.95,
+  "cg_peak_mib": 1038.7,
+  "n_procs": 2,
+  "samples": 59,
+  "mode": "teleai-noext",
+  "cg_current_mib": 995.18
+}

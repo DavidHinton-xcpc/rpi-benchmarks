@@ -1,0 +1,76 @@
+{
+  "entry": "rpi-rpc",
+  "label": "conc4-rpi-rpc",
+  "mode": "teleai-noext",
+  "episodes": 4,
+  "binary": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0",
+  "ready_ms": 42.8,
+  "wall_s": 40.3,
+  "per_session_wall_s": [
+    35.8,
+    40.1,
+    24.2,
+    32.7
+  ],
+  "success_verified": true,
+  "per_session_ok": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "stats": {
+    "tool_calls": 35,
+    "assistant_turns": 24
+  },
+  "tool_breakdown": [
+    {
+      "bash": 2,
+      "read": 4,
+      "edit": 2
+    },
+    {
+      "read": 3,
+      "bash": 4,
+      "edit": 2
+    },
+    {
+      "bash": 3,
+      "read": 4,
+      "edit": 2
+    },
+    {
+      "bash": 4,
+      "read": 3,
+      "edit": 2
+    }
+  ],
+  "memory": {
+    "samples": 186,
+    "interval_s": 0.2,
+    "n_procs_first": 4,
+    "n_procs_max": 7,
+    "tree_rss_initial": 48521216,
+    "tree_rss_max": 198270976,
+    "tree_rss_final": 159809536,
+    "tree_rss_initial_mib": 46.27,
+    "tree_rss_max_mib": 189.09,
+    "tree_rss_final_mib": 152.41,
+    "tree_anon_initial_mib": 5.29,
+    "tree_anon_max_mib": 42.7,
+    "tree_anon_final_mib": 22.32,
+    "tree_file_max_mib": 146.39,
+    "tree_pss_max_mib": 82.58,
+    "max_single_proc_rss_mib": 38.22,
+    "max_single_proc_hwm_mib": 38.22,
+    "max_threads": 46,
+    "max_fds": 72,
+    "cg_peak_mib": 51.61,
+    "cg_current_final_mib": 25.03,
+    "cg_anon_final_mib": 22.32,
+    "cg_anon_max_mib": 42.15,
+    "cg_file_max_mib": 0.49,
+    "cg_cpu_usage_s": 2.412
+  },
+  "root_dir": "/tmp/rpi-c/conc4-rpi-rpc-a53341"
+}

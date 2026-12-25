@@ -1,0 +1,41 @@
+{
+  "entry": "rpi-rpc-plain",
+  "label": "hcmp-plain-e2-r1",
+  "mode": "teleai-noext",
+  "episodes": 2,
+  "ready_ms": 41.4,
+  "wall_s": 28.5,
+  "success_verified": true,
+  "per_session_wall_s": [
+    16.7,
+    28.3
+  ],
+  "memory": {
+    "samples": 137,
+    "interval_s": 0.2,
+    "n_procs_first": 2,
+    "n_procs_max": 5,
+    "tree_rss_initial": 3014656,
+    "tree_rss_max": 118276096,
+    "tree_rss_final": 79892480,
+    "tree_rss_initial_mib": 2.88,
+    "tree_rss_max_mib": 112.8,
+    "tree_rss_final_mib": 76.19,
+    "tree_anon_initial_mib": 0.17,
+    "tree_anon_max_mib": 31.49,
+    "tree_anon_final_mib": 11.46,
+    "tree_file_max_mib": 81.3,
+    "tree_pss_max_mib": 60.29,
+    "max_single_proc_rss_mib": 38.65,
+    "max_single_proc_hwm_mib": 38.65,
+    "max_threads": 26,
+    "max_fds": 45,
+    "cg_peak_mib": 33.85,
+    "cg_current_final_mib": 12.99,
+    "cg_anon_final_mib": 11.46,
+    "cg_anon_max_mib": 31.49,
+    "cg_file_max_mib": 0.38,
+    "cg_cpu_usage_s": 1.469
+  },
+  "root_dir": "/tmp/rpi-c/hcmp-plain-e2-r1-3989f0"
+}

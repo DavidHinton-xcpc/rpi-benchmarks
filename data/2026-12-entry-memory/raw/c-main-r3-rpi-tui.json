@@ -1,0 +1,43 @@
+{
+  "entry": "rpi-tui",
+  "label": "main-r3-rpi-tui",
+  "mode": "teleai-noext",
+  "binary": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0",
+  "root_dir": "/tmp/rpi-c/main-r3-rpi-tui-e2e7af",
+  "ready_ms": 2028.8,
+  "ready": true,
+  "wall_s": 12.6,
+  "success_verified": true,
+  "verify_detail": [
+    ".....                                                                    [100%]",
+    "5 passed in 0.01s"
+  ],
+  "screen_tail": "8;;\u0007     \u001b]8;;\u0007Now applying fixes:                                                                                                \u001b]8;;\u0007                        \u001b]8;;\u0007                                                                                                                        \u001b]8;;\u0007  ● edit shop/store.py 0.2s ▸\u001b]8;;\u0007                                                                                           \u001b]8;;\u0007                                                                                                                        \u001b]8;;\u0007⠦\u001b]8;;\u00073\u001b]8;;\u00074\u001b]8;;\u0007⠧ Working… 11\u001b]8;;\u0007⠇\u001b]8;;\u00075\u001b]8;;\u0007⠏\u001b]8;;\u00076\u001b]8;;\u0007⠋\u001b]8;;\u00077\u001b]8;;\u0007⠙\u001b]8;;\u00078\u001b]8;;\u0007⠹\u001b]8;;\u0007⠸\u001b]8;;\u00079\u001b]8;;\u0007⠼\u001b]8;;\u00071.0\u001b]8;;\u0007⠴\u001b]8;;\u00071\u001b]8;;\u0007⠦\u001b]8;;\u00072\u001b]8;;\u0007⠧\u001b]8;;\u0007⠇\u001b]8;;\u00073\u001b]8;;\u0007⠏\u001b]8;;\u00074\u001b]8;;\u0007⠋ Working… 12\u001b]8;;\u00075\u001b]8;;\u0007⠙\u001b]8;;\u00076\u001b]8;;\u0007⠹\u001b]8;;\u0007⠸\u001b]8;;\u0007",
+  "memory": {
+    "samples": 77,
+    "interval_s": 0.2,
+    "n_procs_first": 1,
+    "n_procs_max": 1,
+    "tree_rss_initial": 1507328,
+    "tree_rss_max": 42504192,
+    "tree_rss_final": 42504192,
+    "tree_rss_initial_mib": 1.44,
+    "tree_rss_max_mib": 40.54,
+    "tree_rss_final_mib": 40.54,
+    "tree_anon_initial_mib": 0.09,
+    "tree_anon_max_mib": 5.96,
+    "tree_anon_final_mib": 5.96,
+    "tree_file_max_mib": 34.58,
+    "tree_pss_max_mib": 38.02,
+    "max_single_proc_rss_mib": 40.54,
+    "max_single_proc_hwm_mib": 40.54,
+    "max_threads": 11,
+    "max_fds": 18,
+    "cg_peak_mib": 7.88,
+    "cg_current_final_mib": 7.14,
+    "cg_anon_final_mib": 5.96,
+    "cg_anon_max_mib": 5.96,
+    "cg_file_max_mib": 0.58,
+    "cg_cpu_usage_s": 0.238
+  }
+}

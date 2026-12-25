@@ -1,0 +1,12 @@
+{
+  "entry": "workrpi-headless",
+  "label": "idle-workrpi-headless",
+  "idle": true,
+  "tree_rss_mib": 16.37,
+  "tree_anon_mib": 1.69,
+  "cg_peak_mib": 2.73,
+  "n_procs": 1,
+  "samples": 20,
+  "mode": "teleai-noext",
+  "boot_ms": 17.5
+}

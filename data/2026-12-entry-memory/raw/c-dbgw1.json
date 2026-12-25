@@ -1,0 +1,31 @@
+{
+  "entry": "workrpi-desktop",
+  "label": "dbgw1",
+  "mode": "teleai-noext",
+  "episodes": 1,
+  "binary": "/home/ubuntu/rpi-perf-eval/workrpi-desktop-0.1.79/WorkrPi",
+  "launch_s": 0.5,
+  "window_found": true,
+  "wall_s": 17.2,
+  "success_verified": true,
+  "verify_detail": [
+    ".....                                                                    [100%]",
+    "5 passed in 0.01s"
+  ],
+  "idle_mem": {
+    "tree_rss_initial_mib": 303.96,
+    "tree_anon_initial_mib": 64.59,
+    "cg_peak_mib": 74.25,
+    "n_procs_first": 4
+  },
+  "memory": {
+    "samples": 155,
+    "tree_rss_max_mib": 405.42,
+    "tree_anon_max_mib": 113.06,
+    "cg_peak_mib": 159.77,
+    "n_procs_max": 7,
+    "max_threads": 55,
+    "max_fds": 116
+  },
+  "root_dir": "/tmp/wrpi-b3/dbgw1-77cce7"
+}

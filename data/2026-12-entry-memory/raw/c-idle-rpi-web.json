@@ -1,0 +1,12 @@
+{
+  "entry": "rpi-web",
+  "label": "idle-rpi-web",
+  "idle": true,
+  "tree_rss_mib": 33.84,
+  "tree_anon_mib": 3.38,
+  "cg_peak_mib": 6.36,
+  "n_procs": 1,
+  "samples": 21,
+  "mode": "teleai-noext",
+  "cg_current_mib": 4.02
+}

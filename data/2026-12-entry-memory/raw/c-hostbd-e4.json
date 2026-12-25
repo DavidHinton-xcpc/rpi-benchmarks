@@ -1,0 +1,47 @@
+{
+  "entry": "rpi-host-breakdown",
+  "label": "hostbd-e4",
+  "episodes": 4,
+  "ok": true,
+  "cg_peak_mib": 53.82,
+  "peak_snapshot": {
+    "procs": [
+      {
+        "pid": 751097,
+        "rss_mib": 10.64,
+        "anon_mib": 1.55,
+        "cmd": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0 --host k5cc56239 --mode rpc "
+      },
+      {
+        "pid": 751100,
+        "rss_mib": 10.73,
+        "anon_mib": 1.55,
+        "cmd": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0 --host k5cc56239 --mode rpc "
+      },
+      {
+        "pid": 751103,
+        "rss_mib": 11.4,
+        "anon_mib": 1.55,
+        "cmd": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0 --host k5cc56239 --mode rpc "
+      },
+      {
+        "pid": 751106,
+        "rss_mib": 11.43,
+        "anon_mib": 1.55,
+        "cmd": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0 --host k5cc56239 --mode rpc "
+      },
+      {
+        "pid": 751115,
+        "rss_mib": 43.55,
+        "anon_mib": 10.55,
+        "cmd": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0 __rpi_local_host k5cc56239 "
+      }
+    ],
+    "cg_peak_bytes": 56434688,
+    "cg_peak_mib": 53.82,
+    "cg_current_mib": 20.61,
+    "cg_anon_mib": 16.74
+  },
+  "samples": 45,
+  "root_dir": "/tmp/rpi-c/hostbd-e4-37fde4"
+}

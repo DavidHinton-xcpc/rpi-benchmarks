@@ -1,0 +1,43 @@
+{
+  "entry": "rpi-tui",
+  "label": "main-r1-rpi-tui",
+  "mode": "teleai-noext",
+  "binary": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0",
+  "root_dir": "/tmp/rpi-c/main-r1-rpi-tui-1c7d45",
+  "ready_ms": 2030.9,
+  "ready": true,
+  "wall_s": 19.4,
+  "success_verified": true,
+  "verify_detail": [
+    ".....                                                                    [100%]",
+    "5 passed in 0.01s"
+  ],
+  "screen_tail": "                                                                                     \u001b]8;;\u0007    17│     def _save(self):                                                                                            \u001b]8;;\u0007    18│         self.path.write_text(json.dumps(self.items, indent=2, sort_keys=True))                                  \u001b]8;;\u0007  19│                                                                                                                 \u001b]8;;\u0007  20│     def discount(self, percent):                                                                                \u001b]8;;\u0007- 21│     \"\"\"Apply percentage discount in-place to all item prices.\u001b]8;;\u0007… 6 more diff lines (Ctrl+O to expand)\u001b]8;;\u0007                                                                                \u001b]8;;\u0007\u001b[48;2",
+  "memory": {
+    "samples": 110,
+    "interval_s": 0.2,
+    "n_procs_first": 1,
+    "n_procs_max": 4,
+    "tree_rss_initial": 1511424,
+    "tree_rss_max": 64270336,
+    "tree_rss_final": 42606592,
+    "tree_rss_initial_mib": 1.44,
+    "tree_rss_max_mib": 61.29,
+    "tree_rss_final_mib": 40.63,
+    "tree_anon_initial_mib": 0.09,
+    "tree_anon_max_mib": 15.59,
+    "tree_anon_final_mib": 6.13,
+    "tree_file_max_mib": 45.7,
+    "tree_pss_max_mib": 48.75,
+    "max_single_proc_rss_mib": 40.63,
+    "max_single_proc_hwm_mib": 40.63,
+    "max_threads": 15,
+    "max_fds": 29,
+    "cg_peak_mib": 27.83,
+    "cg_current_final_mib": 7.09,
+    "cg_anon_final_mib": 6.13,
+    "cg_anon_max_mib": 15.65,
+    "cg_file_max_mib": 0.32,
+    "cg_cpu_usage_s": 0.547
+  }
+}

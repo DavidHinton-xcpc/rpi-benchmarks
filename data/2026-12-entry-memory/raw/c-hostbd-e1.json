@@ -1,0 +1,29 @@
+{
+  "entry": "rpi-host-breakdown",
+  "label": "hostbd-e1",
+  "episodes": 1,
+  "ok": true,
+  "cg_peak_mib": 29.2,
+  "peak_snapshot": {
+    "procs": [
+      {
+        "pid": 750995,
+        "rss_mib": 11.41,
+        "anon_mib": 1.54,
+        "cmd": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0 --host ka1729bbe --mode rpc "
+      },
+      {
+        "pid": 751002,
+        "rss_mib": 38.5,
+        "anon_mib": 5.67,
+        "cmd": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0 __rpi_local_host ka1729bbe "
+      }
+    ],
+    "cg_peak_bytes": 30617600,
+    "cg_peak_mib": 29.2,
+    "cg_current_mib": 8.5,
+    "cg_anon_mib": 7.21
+  },
+  "samples": 62,
+  "root_dir": "/tmp/rpi-c/hostbd-e1-9f4cfd"
+}

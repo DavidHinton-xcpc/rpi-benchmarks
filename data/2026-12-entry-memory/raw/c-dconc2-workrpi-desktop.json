@@ -1,0 +1,48 @@
+{
+  "entry": "workrpi-desktop",
+  "label": "dconc2-workrpi-desktop",
+  "mode": "teleai-noext",
+  "episodes": 2,
+  "binary": "/home/ubuntu/rpi-perf-eval/workrpi-desktop-0.1.79/WorkrPi",
+  "boot_ms": 501.1,
+  "ready_ms": 543.5,
+  "wall_s": 21.2,
+  "per_session_wall_s": [
+    16.3,
+    20.4
+  ],
+  "success_verified": true,
+  "per_session_ok": [
+    true,
+    true
+  ],
+  "area": "workrpi-2dad785d0712ec06",
+  "memory": {
+    "samples": 98,
+    "interval_s": 0.2,
+    "n_procs_first": 1,
+    "n_procs_max": 9,
+    "tree_rss_initial": 1507328,
+    "tree_rss_max": 393097216,
+    "tree_rss_final": 356421632,
+    "tree_rss_initial_mib": 1.44,
+    "tree_rss_max_mib": 374.89,
+    "tree_rss_final_mib": 339.91,
+    "tree_anon_initial_mib": 0.09,
+    "tree_anon_max_mib": 92.85,
+    "tree_anon_final_mib": 73.2,
+    "tree_file_max_mib": 282.17,
+    "tree_pss_max_mib": 228.89,
+    "max_single_proc_rss_mib": 171.42,
+    "max_single_proc_hwm_mib": 171.42,
+    "max_threads": 73,
+    "max_fds": 147,
+    "cg_peak_mib": 106.57,
+    "cg_current_final_mib": 86.2,
+    "cg_anon_final_mib": 73.2,
+    "cg_anon_max_mib": 93.0,
+    "cg_file_max_mib": 7.31,
+    "cg_cpu_usage_s": 1.721
+  },
+  "root_dir": "/tmp/wrpi-b3/c4581451f"
+}

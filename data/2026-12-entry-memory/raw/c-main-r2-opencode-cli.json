@@ -1,0 +1,43 @@
+{
+  "entry": "opencode-cli",
+  "label": "main-r2-opencode-cli",
+  "mode": "teleai-noext",
+  "episodes": 1,
+  "binary": "/home/ubuntu/rpi-perf-eval/opencode/node_modules/.bin/opencode",
+  "wall_s": 110.0,
+  "per_session_wall_s": [
+    109.8
+  ],
+  "success_verified": true,
+  "per_session_ok": [
+    true
+  ],
+  "memory": {
+    "samples": 492,
+    "interval_s": 0.2,
+    "n_procs_first": 1,
+    "n_procs_max": 3,
+    "tree_rss_initial": 1511424,
+    "tree_rss_max": 1355304960,
+    "tree_rss_final": 0,
+    "tree_rss_initial_mib": 1.44,
+    "tree_rss_max_mib": 1292.52,
+    "tree_rss_final_mib": 0.0,
+    "tree_anon_initial_mib": 0.09,
+    "tree_anon_max_mib": 1204.28,
+    "tree_anon_final_mib": 0.0,
+    "tree_file_max_mib": 98.94,
+    "tree_pss_max_mib": 1290.54,
+    "max_single_proc_rss_mib": 1292.52,
+    "max_single_proc_hwm_mib": 1293.43,
+    "max_threads": 24,
+    "max_fds": 45,
+    "cg_peak_mib": 1372.41,
+    "cg_current_final_mib": 495.13,
+    "cg_anon_final_mib": 306.17,
+    "cg_anon_max_mib": 1204.85,
+    "cg_file_max_mib": 188.88,
+    "cg_cpu_usage_s": 105.382
+  },
+  "root_dir": "/tmp/rpi-c/main-r2-opencode-cli-543780"
+}

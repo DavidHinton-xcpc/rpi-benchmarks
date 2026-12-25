@@ -1,0 +1,13 @@
+{
+  "entry": "workrpi-desktop",
+  "label": "idle-workrpi-desktop",
+  "idle": true,
+  "mode": "teleai-noext",
+  "launch_s": 0.5,
+  "window_found": true,
+  "tree_rss_mib": 228.12,
+  "tree_anon_mib": 51.2,
+  "cg_peak_mib": 59.56,
+  "n_procs": 2,
+  "samples": 7
+}

@@ -1,0 +1,41 @@
+{
+  "entry": "rpi-rpc-host",
+  "label": "host-smoke-e1",
+  "mode": "teleai-noext",
+  "episodes": 1,
+  "area": "bf0caebcd",
+  "ready_ms": 82.9,
+  "wall_s": 17.4,
+  "success_verified": true,
+  "per_session_wall_s": [
+    17.1
+  ],
+  "memory": {
+    "samples": 84,
+    "interval_s": 0.2,
+    "n_procs_first": 1,
+    "n_procs_max": 5,
+    "tree_rss_initial": 1290240,
+    "tree_rss_max": 90660864,
+    "tree_rss_final": 52781056,
+    "tree_rss_initial_mib": 1.23,
+    "tree_rss_max_mib": 86.46,
+    "tree_rss_final_mib": 50.34,
+    "tree_anon_initial_mib": 0.15,
+    "tree_anon_max_mib": 26.89,
+    "tree_anon_final_mib": 7.22,
+    "tree_file_max_mib": 59.57,
+    "tree_pss_max_mib": 63.03,
+    "max_single_proc_rss_mib": 38.8,
+    "max_single_proc_hwm_mib": 38.8,
+    "max_threads": 20,
+    "max_fds": 46,
+    "cg_peak_mib": 40.43,
+    "cg_current_final_mib": 19.46,
+    "cg_anon_final_mib": 7.22,
+    "cg_anon_max_mib": 26.93,
+    "cg_file_max_mib": 11.11,
+    "cg_cpu_usage_s": 0.47
+  },
+  "root_dir": "/tmp/rpi-c/host-smoke-e1-d8ff27"
+}

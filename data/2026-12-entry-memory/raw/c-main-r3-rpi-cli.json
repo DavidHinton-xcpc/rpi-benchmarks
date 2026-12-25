@@ -1,0 +1,43 @@
+{
+  "entry": "rpi-cli",
+  "label": "main-r3-rpi-cli",
+  "mode": "teleai-noext",
+  "episodes": 1,
+  "binary": "/home/ubuntu/rpi-perf-eval/bin/rpi-1.5.0",
+  "wall_s": 18.4,
+  "per_session_wall_s": [
+    18.2
+  ],
+  "success_verified": true,
+  "per_session_ok": [
+    true
+  ],
+  "memory": {
+    "samples": 89,
+    "interval_s": 0.2,
+    "n_procs_first": 1,
+    "n_procs_max": 4,
+    "tree_rss_initial": 1507328,
+    "tree_rss_max": 59244544,
+    "tree_rss_final": 36634624,
+    "tree_rss_initial_mib": 1.44,
+    "tree_rss_max_mib": 56.5,
+    "tree_rss_final_mib": 34.94,
+    "tree_anon_initial_mib": 0.09,
+    "tree_anon_max_mib": 14.73,
+    "tree_anon_final_mib": 4.72,
+    "tree_file_max_mib": 42.16,
+    "tree_pss_max_mib": 44.59,
+    "max_single_proc_rss_mib": 34.94,
+    "max_single_proc_hwm_mib": 34.94,
+    "max_threads": 12,
+    "max_fds": 25,
+    "cg_peak_mib": 26.67,
+    "cg_current_final_mib": 5.88,
+    "cg_anon_final_mib": 4.72,
+    "cg_anon_max_mib": 14.81,
+    "cg_file_max_mib": 0.57,
+    "cg_cpu_usage_s": 0.562
+  },
+  "root_dir": "/tmp/rpi-c/main-r3-rpi-cli-1b820a"
+}
